@@ -463,7 +463,33 @@ h3 {
 .hero__subtitle {
   font-size: clamp(1rem, 2.5vw, 1.25rem);
   color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.5rem;
+}
+
+.hero__highlight {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: var(--color-orange-light);
+  font-weight: 600;
   margin-bottom: 2rem;
+  letter-spacing: 0.02em;
+}
+
+.hero__asterisk {
+  color: var(--color-orange);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.hero__asterisk:hover {
+  text-decoration: underline;
+}
+
+.udisc__source {
+  color: var(--color-gray-600);
+  font-style: italic;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
 }
 
 .hero__cta {
